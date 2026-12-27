@@ -15,7 +15,7 @@ Personal portfolio of Carlos Mendoza, a full-stack developer in Bogotá, Colombi
 
 **Web platforms**
 
-- **[Lingolandias Academy](https://lingolandias.com)** — Language-learning platform with 200+ active users, built and run solo: live classes on LiveKit, a built-in LMS, real-time chat and a desktop app (React, NestJS, PostgreSQL, Socket.IO, LiveKit, Electron, Docker).
+- **[Lingolandias Academy](https://lingolandias.com)** — Language-learning platform with 100+ active users, built and run solo: live classes on LiveKit, a built-in LMS, real-time chat and a desktop app (React, NestJS, PostgreSQL, Socket.IO, LiveKit, Electron, Docker).
 - **[Grillr](https://grillr-seven.vercel.app)** — AI mock-interview SaaS (Next.js, NestJS, Prisma, Claude API, Stripe).
 - **[Lingolandias Website](https://lingolandias.net)** — Multi-language marketing site with a level quiz (React, i18next, Express).
 - **[Zaqi Solutions](https://zaqisolutions.com)** — The software studio I founded. It sells Onix, voice agents, websites and custom software.
